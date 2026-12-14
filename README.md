@@ -1,6 +1,7 @@
-### Olá! Eu sou a Gabriele Castro, 
-##### Desenvolvedora Web.
-##### Meu forte é o Frontend
+### Oie, meu nome é Gabriele Castro
+##### Software Engineer | Front-end | React | TypeScript | JavaScript | GraphQL
+
+
 
 
 <br>
